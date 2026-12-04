@@ -1,1 +1,3 @@
-Welcome to the herdr-nvim wiki!
+# herdr-nvim wiki
+
+- [Install on Windows](Install-on-Windows)
